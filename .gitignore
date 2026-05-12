@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+data/raw/*.tif
+data/raw/*.zip
+models/*.pkl
+.DS_Store
+.vscode/
+.idea/
+*.log
+.env
